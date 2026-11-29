@@ -37,9 +37,6 @@ Community
 
 - Slack: Some committers and users are present in the
   channel [#httpcomponents-client](https://the-asf.slack.com/archives/CGC9KPJKH) on the Apache Slack team.
-- StackOverflow: While the user mailing list is the primary resource for asking questions, if you prefer StackOverflow,
-  make sure to tag your question
-  with [apache-httpcomponents](https://stackoverflow.com/questions/tagged/apache-httpcomponents).
 
 Source Code
 -----------
@@ -52,8 +49,7 @@ find the code for each component line and whether that line is still maintained.
 |-----------------------|------------------------------------------------------------------------------------|----------|------------------------------------------------------------------|
 | HttpClient 5.7.x      | [apache/httpcomponents-client](https://github.com/apache/httpcomponents-client/)   | `master` | Development                                                      |
 | HttpClient 5.6.x      | [apache/httpcomponents-client](https://github.com/apache/httpcomponents-client/)   | `5.6.x`  | Stable, actively maintained                                      |
-| HttpCore 5.5.x        | [apache/httpcomponents-core](https://github.com/apache/httpcomponents-core/)       | `master` | Development                                                      |
-| HttpCore 5.4.x        | [apache/httpcomponents-core](https://github.com/apache/httpcomponents-core/)       | `5.4.x`  | Stable, actively maintained                                      |
+| HttpCore 5.5.x        | [apache/httpcomponents-core](https://github.com/apache/httpcomponents-core/)       | `master` | Stable, actively maintained                                      |
 | HttpClient 4.5.x      | [apache/httpcomponents-client](https://github.com/apache/httpcomponents-client/)   | `4.5.x`  | Major defects and security fixes only                            |
 | HttpCore 4.4.x        | [apache/httpcomponents-core](https://github.com/apache/httpcomponents-core/)       | `4.4.x`  | Classic: major defects and security fixes only; NIO: End of Life |
 | HttpAsyncClient 4.1.x | [apache/httpasyncclient](https://github.com/apache/httpasyncclient/)               | `4.1.x`  | End of Life                                                      |

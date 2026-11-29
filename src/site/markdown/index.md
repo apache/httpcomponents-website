@@ -46,22 +46,21 @@ HttpComponents Structure
 client and server side HTTP services with a minimal footprint. HttpCore supports two I/O models: blocking I/O model
 based on the classic Java I/O and non-blocking, event driven I/O model based on Java NIO.
 
+Source code: https://github.com/apache/httpcomponents-core
+
+Issue tracking: https://github.com/apache/httpcomponents-core/issues
+
 ### HttpComponents Client
 
 [HttpClient](./httpcomponents-client-ga/) is a HTTP/1.1 compliant HTTP agent implementation based on HttpCore. It also
 provides reusable components for client-side authentication, HTTP state management, and HTTP connection management.
-HttpComponents Client is a successor of and replacement for
-[Commons HttpClient 3.x](https://hc.apache.org/httpclient-legacy/index.html). Users of Commons HttpClient are strongly
-encouraged to upgrade.
 
-### Commons HttpClient (legacy)
+Source code: https://github.com/apache/httpcomponents-client
 
-Commons HttpClient 3.x codeline is at the end of life. All users of Commons HttpClient 3.x are strongly encouraged to
-upgrade to HttpClient 4.1. 
+Issue tracking: https://github.com/apache/httpcomponents-client/issues
 
-Source Code
------------
+### Project documentation
 
-The source code of all HttpComponents is available on GitHub. See
-[Get Involved](get-involved.html#Source_Code) for the repository, branch and maintenance status
-of each component line.
+The project documentation and the project site content reside in a seaprate project at GitHub. 
+
+Source code: https://github.com/apache/httpcomponents-website
