@@ -38,8 +38,11 @@
   <packaging>jar</packaging>
 
   <properties>
+    <javaVersion>17</javaVersion>
+    <maven.compiler.source>${javaVersion}</maven.compiler.source>
+    <maven.compiler.target>${javaVersion}</maven.compiler.target>
     <hc4.client.version>4.5.14</hc4.client.version>
-    <hc5.core.version>5.5-beta3</hc5.core.version>
+    <hc5.core.version>5.5</hc5.core.version>
     <hc5.client.version>5.7-beta1</hc5.client.version>
     <slf4j.version>1.7.36</slf4j.version>
   </properties>
