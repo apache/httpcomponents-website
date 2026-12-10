@@ -20,6 +20,11 @@
 HttpComponents Project News
 ===========================
 
+###### 10 Dec 2026 - HttpComponents Core 5.5.1 GA released
+
+This maintenance release fixes several defects found since the previous release including
+a defect in the HTTP/2 rapid reset defence logic.
+
 ###### 23 Nov 2026 - HttpComponents Core 5.5 GA released
 
 This is the first GA release in the 5.4 release series. This release improves HTTP/2 protocol
