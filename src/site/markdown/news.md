@@ -20,6 +20,11 @@
 HttpComponents Project News
 ===========================
 
+###### 14 Dec 2026 - HttpComponents Client 5.6.6 GA released
+
+This maintenance release fixes several defects found since the previous release and improves
+performance of request preprosessing by optimizing the request path prefix extraction code.
+
 ###### 10 Dec 2026 - HttpComponents Core 5.5.1 GA released
 
 This maintenance release fixes several defects found since the previous release including
