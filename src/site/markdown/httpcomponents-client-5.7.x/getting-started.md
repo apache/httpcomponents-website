@@ -50,7 +50,7 @@ requirements but the classic HttpClient is likely the most reasonable option to 
 started with. If the application can benefit from the message exchange multiplexing, one 
 can migrate from the classic implementation to Async HttpClient or Async HTTP/2 
 HttpClient as described in the 
-[Migration Guide](../httpcomponents-client-5.6.x/migration-guide/migration-to-async-simple.html)  
+[Migration Guide](migration-guide/migration-to-async-simple.html)  
 
 For applications designed around REST communication the 
 [Jakarta REST Bindings](rest-client.md) may be a good choice.   

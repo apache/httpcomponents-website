@@ -149,9 +149,6 @@ fully leased:
 
 * `HttpAsyncClientBuilder#evictExpiredConnections()` runs `closeExpired()` once
   a minute, so the timeout can fire up to a minute late.
-* With HttpCore 5.4.4, which HttpClient 5.6.x depends on, `closeExpired()` does
-  not fail pending requests in the `STRICT` pool. Use the `LAX` or `OFFLOCK`
-  policy, or HttpCore 5.5 or later.
 
 The classic connection manager and the `OFFLOCK` policy are not affected.
 

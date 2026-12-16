@@ -122,10 +122,10 @@ goes through them.
 
 | Phase                                | Setting                                                                                                                                                  | Default                                  |
 |--------------------------------------|----------------------------------------------------------------------------------------------------------------------------------------------------------|------------------------------------------|
-| Waiting for a connection from a pool | [RequestConfig](/httpcomponents-client-5.6.x/current/httpclient5/apidocs/org/apache/hc/client5/http/config/RequestConfig.html) `connectionRequestTimeout` | 3 minutes                                |
+| Waiting for a connection from a pool | [RequestConfig](/httpcomponents-client-5.7.x/current/httpclient5/apidocs/org/apache/hc/client5/http/config/RequestConfig.html) `connectionRequestTimeout` | 3 minutes                                |
 | Host name resolution                 | none                                                                                                                                                     | -                                        |
-| TCP connect                          | [ConnectionConfig](/httpcomponents-client-5.6.x/current/httpclient5/apidocs/org/apache/hc/client5/http/config/ConnectionConfig.html) `connectTimeout`    | 3 minutes                                |
-| TLS handshake                        | [TlsConfig](/httpcomponents-client-5.6.x/current/httpclient5/apidocs/org/apache/hc/client5/http/config/TlsConfig.html) `handshakeTimeout`                | the connect timeout                      |
+| TCP connect                          | [ConnectionConfig](/httpcomponents-client-5.7.x/current/httpclient5/apidocs/org/apache/hc/client5/http/config/ConnectionConfig.html) `connectTimeout`    | 3 minutes                                |
+| TLS handshake                        | [TlsConfig](/httpcomponents-client-5.7.x/current/httpclient5/apidocs/org/apache/hc/client5/http/config/TlsConfig.html) `handshakeTimeout`                | the connect timeout                      |
 | Request and response exchange        | the socket timeout, see [Socket Timeout](#Socket_Timeout)                                                                                                | 3 minutes (classic), no timeout (async) |
 
 * Host name resolution is done by the `DnsResolver` before the connect timeout starts.

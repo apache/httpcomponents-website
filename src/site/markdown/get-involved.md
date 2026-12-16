@@ -47,8 +47,7 @@ find the code for each component line and whether that line is still maintained.
 
 | Component             | Repository                                                                         | Branch   | Status                                                           |
 |-----------------------|------------------------------------------------------------------------------------|----------|------------------------------------------------------------------|
-| HttpClient 5.7.x      | [apache/httpcomponents-client](https://github.com/apache/httpcomponents-client/)   | `master` | Development                                                      |
-| HttpClient 5.6.x      | [apache/httpcomponents-client](https://github.com/apache/httpcomponents-client/)   | `5.6.x`  | Stable, actively maintained                                      |
+| HttpClient 5.7.x      | [apache/httpcomponents-client](https://github.com/apache/httpcomponents-client/)   | `master` | Stable, actively maintained                                      |
 | HttpCore 5.5.x        | [apache/httpcomponents-core](https://github.com/apache/httpcomponents-core/)       | `master` | Stable, actively maintained                                      |
 | HttpClient 4.5.x      | [apache/httpcomponents-client](https://github.com/apache/httpcomponents-client/)   | `4.5.x`  | Major defects and security fixes only                            |
 | HttpCore 4.4.x        | [apache/httpcomponents-core](https://github.com/apache/httpcomponents-core/)       | `4.4.x`  | Classic: major defects and security fixes only; NIO: End of Life |

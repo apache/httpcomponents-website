@@ -20,6 +20,36 @@
 HttpComponents Project News
 ===========================
 
+###### 16 Dec 2026 - HttpComponents Client 5.7 GA released
+
+This is the first GA release in the 5.7 release series. The 5.7 line introduces several
+new modules with Server-Sent Events (SSE) client, WebSocket client and Jakarta REST
+client implementations that build upon the common foundation of the core and client
+modules. Please note the Jakarta REST client presently supports a sub-set of jakarta.ws.rs
+APIs only. The 5.7 line also introduces full support for QUERY method including QUERY
+response caching and Happy Eyeballs connectivity.
+
+Notable changes and features included in the 5.7 series:
+
+* [Experimental] Server-Sent Events (SSE) client optimized to handle push event streams.
+
+* [Experimental] WebSocket protocol support (client-side and server-side).
+
+* [Experimental] Optional execution queue that enforces a limit on the number of requests
+  executed concurrently by the same async client instance.
+
+* Caffeine-based cache backend.
+
+* OFFLOCK pool concurrency policy for connection pools (classic and async).
+
+* TLS-Required mode support.
+
+* Jakarta REST client, supporting a subset of jakarta.ws.rs APIs.
+
+* QUERY method support / QUERY response caching support.
+
+* [Experimental] Support for Happy Eyeballs connectivity (RFC 8305).
+
 ###### 14 Dec 2026 - HttpComponents Client 5.6.6 GA released
 
 This maintenance release fixes several defects found since the previous release and improves
@@ -70,26 +100,6 @@ and expired connection eviction. This release also introduces configuration
 improvements to HTTP/2 session pooling (HTTP/2 connection pool with message
 multiplexing) and SSE support improvements as well as HTTP header parsing
 optimization.
-
-Notable changes and features included in the 5.7 series:
-
-* [Experimental] Server-Sent Events (SSE) client optimized to handle push event streams.
-
-* [Experimental] WebSocket protocol support (client-side and server-side).
-
-* [Experimental] Optional execution queue that enforces a limit on the number of requests
-  executed concurrently by the same async client instance.
-
-* Caffeine-based cache backend.
-
-* OFFLOCK pool concurrency policy for connection pools (classic and async).
-
-* TLS-Required mode support.
-
-* Jakarta REST client, supporting a subset of jakarta.ws.rs APIs.
-
-* QUERY method support / QUERY response caching support.
-
 
 ###### 14 Oct 2026 - HttpComponents Core 5.5-beta4 released
 
