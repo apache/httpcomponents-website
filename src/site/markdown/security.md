@@ -52,3 +52,9 @@ For this reason, you should use a
 [CredentialsProvider](https://github.com/apache/httpcomponents-client/blob/master/httpclient5/src/main/java/org/apache/hc/client5/http/auth/CredentialsProvider.java)
 instead of adding security headers manually. Please see the
 [ClientAuthentication example](https://github.com/apache/httpcomponents-client/blob/master/httpclient5/src/test/java/org/apache/hc/client5/http/examples/ClientAuthentication.java)
+
+HttpComponents Client considers direct caching proxies explicitly set by the user as implicitly trusted and operating 
+in a secure and protected zone. HttpComponents Client provides no extra defence measures in case one chooses to use 
+a public / open / untrusted caching proxy. In circumstances when such caching proxy becomes compromised or is being 
+used to manipulate the traffic between the client and the target origin server HttpComponents Client
+cannot be expected to provide any extra protection beyond what mandatory requirements of the HTTP protocol.
